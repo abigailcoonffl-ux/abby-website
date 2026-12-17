@@ -1,0 +1,47 @@
+/* From-scratch CSS: intentionally independent of the professional page styles. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background-color: #fff4f7; color: #3c3035; font-family: Arial, Helvetica, sans-serif; line-height: 1.65; }
+a { color: #9e4564; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #9e4564; outline-offset: 4px; }
+.scratch-header { background-color: #fffafa; border-bottom: 1px solid #ecd5de; }
+.nav-container { max-width: 1120px; padding: 18px 30px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.logo { font: bold 32px Georgia, serif; letter-spacing: -2px; color: #3c3035; text-decoration: none; }
+.logo span { color: #d67494; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
+nav a { text-decoration: none; font-size: 14px; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+.page-shell { max-width: 1120px; margin: 0 auto; padding: 42px 30px 20px; }
+.intro-block { display: grid; grid-template-columns: 1.4fr 0.85fr; align-items: center; gap: 42px; margin-bottom: 34px; }
+.intro-text { padding: 26px 0; }
+.category { font-size: 11px; font-weight: bold; color: #9e4564; letter-spacing: 1.5px; margin: 0 0 14px; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: normal; }
+h1 { font-size: clamp(48px,7vw,79px); line-height: 1.02; letter-spacing: -3px; margin: 0 0 20px; }
+h1 em { color: #9e4564; }
+h2 { font-size: clamp(29px,4vw,42px); line-height: 1.13; letter-spacing: -0.9px; margin: 0 0 12px; }
+.intro-text > p:not(.category) { font-size: 18px; color: #705c66; }
+.jump-link { display: inline-block; padding: 8px 0; font-weight: bold; }
+.photo-block { padding: 10px; border: 1px solid #ecd4df; background: white; border-radius: 18px; }
+.photo-block img { display: block; width: 100%; height: 340px; object-fit: cover; border-radius: 12px; }
+.photo-block p { margin: 8px 3px 2px; font-size: 13px; color: #705c66; }
+.content-block { background-color: #fffdfd; border: 1px solid #ecd4df; border-radius: 18px; padding: 31px; margin: 24px 0; }
+.content-block > p { margin: 0 0 14px; }
+.bucket-list { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin: 25px 0 4px; padding-left: 25px; }
+.bucket-list > li { padding-left: 6px; padding-right: 12px; }
+.bucket-list > li::marker { font-size: 19px; font-weight: bold; color: #9e4564; }
+.bucket-list ul { padding-left: 19px; margin-top: 7px; color: #705c66; font-size: 15px; }
+.bucket-list li li { margin: 5px 0; }
+.video-block { display: grid; grid-template-columns: 0.85fr 1.15fr; align-items: center; gap: 26px; }
+.video-frame { background: #f0dce2; border-radius: 10px; overflow: hidden; aspect-ratio: 16/9; }
+.video-frame iframe { display: block; width: 100%; height: 100%; border: none; }
+.dashboard-frame { width: 100%; overflow-x: auto; border: 1px solid #ecd5de; border-radius: 8px; background: #fff; }
+.dashboard-frame iframe { display: block; width: 100%; min-width: 880px; height: 760px; border: 0; }
+.source { margin-top: 13px !important; margin-bottom: 0 !important; font-size: 13px; color: #705c66; }
+.app-promo { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 30px; background-color: #f2d8e2; border-radius: 18px; margin: 24px 0; }
+.app-promo p { margin: 0; max-width: 650px; }
+.button { display: inline-block; flex-shrink: 0; text-decoration: none; background-color: #9e4564; color: white; border-radius: 99px; font-size: 14px; font-weight: bold; padding: 12px 20px; }
+.button:hover { background-color: #7e3450; }
+.page-end { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 4px; font-size: 14px; font-weight: bold; }
+footer { padding: 22px; background: #fffafa; border-top: 1px solid #ecd5de; color: #705c66; text-align: center; font-size: 13px; }
+@media (max-width:800px) { .intro-block,.video-block { grid-template-columns: 1fr; gap: 19px; } .bucket-list { grid-template-columns: 1fr; gap: 16px; } .photo-block img { height: 370px; object-position: center 56%; } .app-promo { align-items: flex-start; flex-direction: column; } }
+@media (max-width:480px) { .nav-container,.page-shell { padding-left: 16px; padding-right: 16px; } nav { gap: 12px; } nav a { font-size: 12px; } .logo { font-size: 26px; } .intro-text { padding: 0; } .content-block,.app-promo { padding: 19px; } .page-shell { padding-top: 25px; } .photo-block img { height: 290px; } .page-end { align-items: flex-start; flex-direction: column; } }

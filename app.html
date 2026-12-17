@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adventure Passport | Abby Coon</title>
+  <style>
+    :root{--ink:#382d32;--muted:#715f67;--rose:#9f4665;--pink:#f0d2df;--line:#ead0da;--paper:#fff8fa;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif}button,select,input{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.58}a{color:var(--rose)}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ae5271;outline-offset:3px}nav{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:15px max(24px,calc((100% - 1050px)/2));gap:14px;background:white}nav .logo{font:bold 30px Georgia,serif;letter-spacing:-2px;color:var(--ink);text-decoration:none}nav .logo span{color:#d47796}nav .links{display:flex;gap:20px;font-weight:bold;font-size:14px;flex-wrap:wrap}nav .links a{text-decoration:none}main{max-width:1050px;padding:38px 24px;margin:auto}.heading{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;margin-bottom:25px}.heading h1{font:normal clamp(42px,6vw,70px)/1 Georgia,serif;letter-spacing:-2.6px;margin:0 0 9px}.heading p{margin:0;color:var(--muted);max-width:580px;font-size:17px}.pill{font-size:13px;border:1px solid var(--line);border-radius:50px;padding:7px 13px;background:white;font-weight:bold;color:var(--rose);white-space:nowrap}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}.stat{padding:18px;background:white;border:1px solid var(--line);border-radius:14px}.stat span{font-size:12px;color:var(--muted);display:block;font-weight:bold}.stat strong{font:normal 32px Georgia,serif;color:var(--rose);display:block;margin-top:6px}.stat small{color:var(--muted);font-size:12px}.progress{height:8px;background:#f0e0e6;border-radius:10px;overflow:hidden;margin-top:11px}.progress div{height:100%;background:#c76e8d;width:0%;transition:width .3s}.workspace{display:grid;grid-template-columns:1.3fr .9fr;gap:20px;align-items:start}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px}.card h2{font:normal 30px Georgia,serif;margin:0 0 6px;letter-spacing:-.6px}.card p{color:var(--muted);margin:0 0 14px}.filters{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.filters label,.note-label{display:block;font-size:12px;font-weight:bold;color:var(--muted);margin-bottom:6px}.filters select,.note-input{width:100%;border:1px solid #dfc0cc;background:#fffafa;padding:10px 11px;border-radius:9px;color:var(--ink)}.challenge{background:#f8e5ed;border:1px solid #edcbd8;border-radius:14px;padding:23px;min-height:212px}.challenge-meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}.tag{padding:4px 9px;background:white;border-radius:30px;color:#89435d;font-size:11px;font-weight:bold}.challenge h3{font:normal 32px/1.14 Georgia,serif;margin:0 0 9px;letter-spacing:-.5px}.challenge p{font-size:15px;color:#64515c;margin:0}.challenge .pts{margin-top:13px;font-weight:bold;font-size:14px;color:var(--rose)}.note-row{margin:17px 0}.actions{display:flex;gap:9px;flex-wrap:wrap}.primary,.secondary{border-radius:99px;font-weight:bold;padding:11px 16px;font-size:14px;border:1px solid var(--rose);color:white;background:var(--rose)}.primary:hover{background:#7f3851}.secondary{background:white;color:var(--rose)}.secondary:hover{background:#f8e5ed}.subtle{border:0;background:transparent;color:var(--rose);text-decoration:underline;font-size:13px;padding:7px 0}.stamps{min-height:100px;margin-top:16px;display:grid;gap:10px}.empty{padding:20px;background:#fff7fa;border-radius:10px;border:1px dashed #dfb8c8;font-size:14px}.stamp{padding:12px;border-radius:10px;background:#fff8fa;border:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:center}.stamp-name{font-weight:bold;font-size:14px}.stamp-detail{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.stamp-points{border:1px solid #dfb6c6;background:#f8e5ed;color:var(--rose);padding:5px 9px;border-radius:8px;font-size:12px;font-weight:bold;white-space:nowrap}.passport-bottom{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:7px;color:var(--muted);font-size:12px}.status{min-height:24px;margin-top:12px;font-size:13px;color:var(--rose);font-weight:bold}.footnote{font-size:13px;color:var(--muted);margin-top:22px;text-align:center}.back{display:inline-block;margin-top:20px;color:var(--rose);font-size:14px;font-weight:bold}.badge-preview{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.badge{border-radius:30px;background:#f5edf0;color:#78616b;padding:6px 10px;font-size:12px;font-weight:bold;border:1px solid #ead9e0}.badge.earned{background:#e8f0e7;border-color:#bbcdb9;color:#355a38}.badge-title{font-size:13px;font-weight:bold;color:var(--muted);margin:21px 0 0}.note-input:disabled{background:#f2ebee}.stamp .memory{margin-top:4px;font-style:italic}.badge.earned::before{content:'✓ ';font-weight:bold}
+    @media(max-width:760px){.workspace{grid-template-columns:1fr}.heading{flex-direction:column;align-items:flex-start;gap:10px}.stats{gap:7px}.stat{padding:12px}.stat strong{font-size:25px}.stat small{font-size:11px}main{padding:26px 16px}.card{padding:17px}}@media(max-width:390px){nav{padding:13px 14px}nav .links{gap:10px;font-size:12px}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}.challenge{padding:17px}.challenge h3{font-size:27px}.actions button{flex:1}.filters{gap:7px}.passport-bottom{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <nav aria-label="Website navigation"><a class="logo" href="index.html">abby<span>.</span></a><div class="links"><a href="scratch.html">Adventures</a><a href="resume.html">Résumé</a><a href="index.html">Home</a></div></nav>
+  <main>
+    <header class="heading"><div><h1>Adventure Passport</h1><p>Discover new ways to explore Utah. Choose a challenge, go do it, and collect a stamp in your digital passport.</p></div><span class="pill">Utah edition</span></header>
+    <section class="stats" aria-label="Your adventure statistics">
+      <div class="stat"><span>Adventure points</span><strong id="points">0</strong><small>Earned from completed challenges</small></div>
+      <div class="stat"><span>Passport stamps</span><strong id="stampsCount">0</strong><small id="stampRatio">0 of 12 challenges</small></div>
+      <div class="stat"><span>Next milestone</span><strong id="milestone">30 pts</strong><small id="milestoneLabel">Trail Starter</small><div class="progress" role="progressbar" id="progressTrack" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0" aria-label="Points toward next milestone"><div id="progressBar"></div></div></div>
+    </section>
+    <div class="workspace">
+      <section class="card"><h2>Find your next challenge</h2><p>Pick your season and difficulty, then shuffle for an adventure.</p>
+        <div class="filters"><div><label for="season">Season</label><select id="season"><option value="all">Any season</option><option value="winter">Winter</option><option value="warm">Spring / summer / fall</option><option value="any">Year-round</option></select></div><div><label for="difficulty">Difficulty</label><select id="difficulty"><option value="all">Any difficulty</option><option value="Easy">Easy · 10 pts</option><option value="Moderate">Moderate · 20 pts</option><option value="Challenge">Challenge · 30 pts</option></select></div></div>
+        <div class="challenge" aria-live="polite"><div class="challenge-meta" id="challengeMeta"></div><h3 id="challengeTitle"></h3><p id="challengeDescription"></p><div id="challengePoints" class="pts"></div></div>
+        <div class="note-row"><label class="note-label" for="note">Add a memory (optional)</label><input id="note" class="note-input" maxlength="120" placeholder="Who was there? What made it fun?"></div>
+        <div class="actions"><button class="secondary" id="shuffle" type="button">Shuffle challenge ↻</button><button class="primary" id="complete" type="button">Collect my stamp ✓</button></div><p id="status" class="status" role="status"></p>
+      </section>
+      <section class="card"><h2>My passport</h2><p>Your adventures are saved on this device.</p><div id="passport" class="stamps" aria-live="polite"></div><p class="badge-title">Milestone badges</p><div class="badge-preview" id="badges"></div><div class="passport-bottom"><span>Each challenge earns one stamp.</span><button class="subtle" id="reset" type="button">Reset passport</button></div></section>
+    </div>
+    <p class="footnote">Challenges are ideas, not verified accomplishments. Check conditions, choose routes appropriate for your skill level, and plan responsibly.</p><a class="back" href="scratch.html">← Back to the adventure page</a>
+  </main>
+  <script>
+    // Customize this array to add your own challenges and point values.
+    const challenges = [
+      {id:'w1',title:'Snowboard a new run',season:'winter',difficulty:'Moderate',description:'Choose an open groomed run appropriate for your ability and enjoy a new view of the mountain.'},
+      {id:'w2',title:'Snowy hot cocoa walk',season:'winter',difficulty:'Easy',description:'Bundle up, grab a hot cocoa, and take a short walk somewhere scenic with a friend.'},
+      {id:'w3',title:'Try a winter skill lesson',season:'winter',difficulty:'Challenge',description:'Book a lesson with a qualified instructor and work toward a new skill on the slopes.'},
+      {id:'w4',title:'Build a snow creation',season:'winter',difficulty:'Easy',description:'Make a snow sculpture or snowman with a friend and take a silly photo to remember it.'},
+      {id:'s1',title:'Sunset at a local viewpoint',season:'warm',difficulty:'Easy',description:'Find an accessible scenic overlook, pack a snack, and watch the colors change.'},
+      {id:'s2',title:'Explore a new marked trail',season:'warm',difficulty:'Moderate',description:'Pick a marked trail that fits your fitness level, bring water, and take in a new view.'},
+      {id:'s3',title:'Red rock road trip',season:'warm',difficulty:'Challenge',description:'Plan an outing to a red rock park or scenic area. Pick legal parking, an accessible route, and a fun playlist.'},
+      {id:'s4',title:'Picnic with a mountain view',season:'warm',difficulty:'Easy',description:'Pack a picnic, invite a friend, and spend an hour enjoying the outdoors.'},
+      {id:'a1',title:'Find a hidden gem',season:'any',difficulty:'Easy',description:'Visit a local park, neighborhood trail, or scenic spot you have never been to before.'},
+      {id:'a2',title:'Adventure photo scavenger hunt',season:'any',difficulty:'Moderate',description:'Find five photo subjects: a mountain view, something pink, an interesting texture, a trail sign, and a group selfie.'},
+      {id:'a3',title:'Plan a friend-group adventure',season:'any',difficulty:'Challenge',description:'Coordinate a group outing, pick an activity and meeting time, and create a shared itinerary.'},
+      {id:'a4',title:'Sunrise before breakfast',season:'any',difficulty:'Moderate',description:'Wake up early and watch the sunrise from a safe, accessible public spot. Bring a warm layer.'}
+    ];
+    const points = {Easy:10,Moderate:20,Challenge:30};
+    const seasonLabel = {winter:'Winter',warm:'Warm weather',any:'Year-round'};
+    const milestones = [{target:30,title:'Trail Starter'},{target:80,title:'Peak Seeker'},{target:150,title:'Adventure Pro'}];
+    const STORAGE_KEY = 'abby-adventure-passport-v1';
+    const $=id=>document.getElementById(id);
+    let saved=[];
+    try { const data=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); if(Array.isArray(data)) saved=data.filter(row=>row&&challenges.some(c=>c.id===row.id)); } catch(e) { saved=[]; }
+    // Avoid duplicate stamps even if local data is malformed.
+    saved=saved.filter((row,index,array)=>array.findIndex(x=>x.id===row.id)===index);
+    let current=null;
+    function persist(){ try {localStorage.setItem(STORAGE_KEY,JSON.stringify(saved));return true;}catch(e){return false;} }
+    function matching(){return challenges.filter(c=>($('season').value==='all'||c.season===$('season').value)&&($('difficulty').value==='all'||c.difficulty===$('difficulty').value)&&!saved.some(s=>s.id===c.id));}
+    function choose(avoidRepeat=true){const candidates=matching(); const alternatives=avoidRepeat&&current?candidates.filter(c=>c.id!==current.id):candidates; const pool=alternatives.length?alternatives:candidates; current=pool.length?pool[Math.floor(Math.random()*pool.length)]:null; $('note').value=''; renderChallenge();}
+    function renderChallenge(){
+      $('challengeMeta').replaceChildren();
+      $('complete').disabled=!current; $('note').disabled=!current; $('shuffle').disabled=matching().length<2;
+      if(!current){$('challengeTitle').textContent='No uncollected challenges here';$('challengeDescription').textContent='Try another season or difficulty, or celebrate the stamps you have already collected.';$('challengePoints').textContent='';return;}
+      [seasonLabel[current.season],current.difficulty].forEach(v=>{const span=document.createElement('span');span.className='tag';span.textContent=v;$('challengeMeta').append(span);});
+      $('challengeTitle').textContent=current.title;$('challengeDescription').textContent=current.description;$('challengePoints').textContent='+'+points[current.difficulty]+' adventure points';
+    }
+    function renderPassport(){
+      const total=saved.reduce((sum,s)=>sum+points[challenges.find(c=>c.id===s.id).difficulty],0);
+      $('points').textContent=total;$('stampsCount').textContent=saved.length;$('stampRatio').textContent=saved.length+' of '+challenges.length+' challenges';
+      const next=milestones.find(m=>total<m.target); const target=next?next.target:milestones[milestones.length-1].target;
+      $('milestone').textContent=next?(target-total)+' pts':'All earned';$('milestoneLabel').textContent=next?next.title:'All milestone badges';$('progressBar').style.width=Math.min(100,total/target*100)+'%';$('progressTrack').setAttribute('aria-valuemax',target);$('progressTrack').setAttribute('aria-valuenow',Math.min(total,target));
+      $('passport').replaceChildren();
+      if(!saved.length){const p=document.createElement('p');p.className='empty';p.textContent='Your passport is waiting for its first stamp!';$('passport').append(p);}
+      [...saved].reverse().forEach(s=>{const c=challenges.find(ch=>ch.id===s.id);const stamp=document.createElement('div');stamp.className='stamp';const left=document.createElement('div');const name=document.createElement('div');name.className='stamp-name';name.textContent=c.title;const detail=document.createElement('div');detail.className='stamp-detail';detail.textContent=s.date+' · '+c.difficulty;left.append(name,detail);if(s.note){const note=document.createElement('div');note.className='stamp-detail memory';note.textContent=s.note;left.append(note);}const badge=document.createElement('span');badge.className='stamp-points';badge.textContent='+'+points[c.difficulty]+' pts';stamp.append(left,badge);$('passport').append(stamp);});
+      $('badges').replaceChildren();milestones.forEach(m=>{const b=document.createElement('span');b.className='badge'+(total>=m.target?' earned':'');b.textContent=m.title+' · '+m.target+' pts';$('badges').append(b);});$('reset').disabled=!saved.length;
+    }
+    $('season').addEventListener('change',()=>{$('status').textContent='';choose(false);});$('difficulty').addEventListener('change',()=>{$('status').textContent='';choose(false);});$('shuffle').addEventListener('click',()=>{$('status').textContent='';choose();});
+    $('complete').addEventListener('click',()=>{if(!current||saved.some(s=>s.id===current.id))return; const c=current; saved.push({id:c.id,note:$('note').value.trim(),date:new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})});const ok=persist();renderPassport();choose(false);$('status').textContent='Stamp collected! +'+points[c.difficulty]+' points.'+(ok?'':' Device storage is unavailable; progress lasts for this session only.');});
+    $('reset').addEventListener('click',()=>{if(!confirm('Clear all stamps and points on this device?'))return;saved=[];const ok=persist();choose(false);renderPassport();$('status').textContent=ok?'Your passport has been reset.':'Reset for this session only; device storage is unavailable.';});
+    renderPassport();choose(false);
+  </script>
+</body>
+</html>

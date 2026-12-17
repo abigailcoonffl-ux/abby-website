@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Utah Adventures | Abby Coon</title>
+  <!-- This page deliberately uses only my independent, from-scratch stylesheet. -->
+  <link rel="stylesheet" href="assets/scratch.css">
+</head>
+<body id="top">
+  <header class="scratch-header">
+    <div class="nav-container"><a class="logo" href="index.html">abby<span>.</span></a><nav aria-label="Website navigation"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="app.html">Adventure Passport</a></nav></div>
+  </header>
+  <main class="page-shell">
+    <!-- The introduction, gear card, and media panels are separate styled divs. -->
+    <div class="intro-block">
+      <div class="intro-text"><p class="category">MY FAVORITE WAYS TO EXPLORE UTAH</p><h1>Good days<br>in the <em>mountains.</em></h1><p>Utah is one of my favorite places to get outside. I love the snow, hiking, spontaneous road trips, and the feeling of trying something new. Snowboarding has become one of the adventures I’m most excited to keep getting better at.</p><a class="jump-link" href="#snow-data">Jump to the ski resort dashboard ↓</a></div>
+      <div class="photo-block"><img src="assets/snowboard.jpg" alt="Illustrative pink snowboard leaning by a snow-covered fence in the mountains" width="1000" height="1500"><p>Winter is for making memories on the mountain.</p></div>
+    </div>
+    <div class="content-block" id="bucket-list">
+      <h2>My adventure bucket list</h2><p>Three ways I want to keep exploring, one season at a time:</p>
+      <!-- An unordered list nested inside an ordered list. -->
+      <ol class="bucket-list">
+        <li><strong>Winter days</strong><ul><li>Get more comfortable on my snowboard.</li><li>Spend a day riding at Sundance.</li><li>Try a new ski resort with friends.</li></ul></li>
+        <li><strong>Warmer weather</strong><ul><li>Go hiking in the Utah mountains.</li><li>Explore somewhere with red rock views.</li><li>Plan a scenic road trip.</li></ul></li>
+        <li><strong>Anytime adventures</strong><ul><li>Find a new local trail or viewpoint.</li><li>Watch a sunrise or sunset outside.</li><li>Challenge my friends to try something new.</li></ul></li>
+      </ol>
+    </div>
+    <div class="content-block video-block" id="video">
+      <div><p class="category">LEARNING SOMETHING NEW</p><h2>Snowboarding basics</h2><p>This REI video demonstrates the fundamentals of riding, including stance, gliding, turns, and traverses. It is a helpful starting point for beginners.</p><p><a href="https://www.youtube.com/watch?v=SqpVHk2O778" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p></div>
+      <div class="video-frame"><iframe title="How to Snowboard — the basics of riding for your first day, by REI" src="https://www.youtube.com/embed/SqpVHk2O778" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div>
+    <div class="content-block dashboard-block" id="snow-data">
+      <p class="category">A LITTLE DATA BEFORE THE NEXT TRIP</p><h2>Where is the best powder?</h2><p>Use the interactive Tableau dashboard below to compare regions, ski resorts, and historical snowfall. Select a region or switch to the Best Resort and Full map tabs to explore different views.</p>
+      <div class="dashboard-frame"><iframe title="Interactive Top Ski Resorts dashboard by Greg Emmerich on Tableau Public" src="https://public.tableau.com/views/TopSkiResorts/BestWeek?:showVizHome=no&amp;:embed=yes&amp;:tabs=yes" loading="lazy" allowfullscreen></iframe></div>
+      <p class="source">Source: Greg Emmerich, <a href="https://public.tableau.com/app/profile/greg.emmerich/viz/TopSkiResorts/BestWeek" target="_blank" rel="noopener noreferrer">Top Ski Resorts on Tableau Public</a> (published 2018; historical data from OnTheSnow.com). This is not a current snow report.</p>
+    </div>
+    <div class="app-promo"><div><h2>Ready for an adventure?</h2><p>I took my idea for an adventure challenge and turned it into an interactive digital passport. Pick an activity and earn points as you explore.</p></div><a class="button" href="app.html">Open Adventure Passport →</a></div>
+    <div class="page-end"><a href="#top">Back to top ↑</a><a href="index.html">Return to my professional site →</a></div>
+  </main>
+  <footer>© 2026 Abby Coon · Made for my BYU web development project</footer>
+</body>
+</html>
